@@ -1,0 +1,6 @@
+{
+  "name": "SkillScope AI",
+  "description": "AI Job Skill Analyzer that matches resumes against current market demand using machine learning models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
